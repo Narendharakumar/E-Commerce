@@ -1,0 +1,11 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial}
+body{background:#f4f6f8}
+header{background:#0f172a;color:#fff;padding:15px 40px;display:flex;justify-content:space-between}
+nav a{color:white;margin-left:15px;text-decoration:none}
+.hero{text-align:center;padding:60px;background:linear-gradient(135deg,#6366f1,#22c55e);color:white}
+.products{padding:40px;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.card{background:white;padding:20px;border-radius:12px;box-shadow:0 10px 20px rgba(0,0,0,.1)}
+.card img{width:100%}
+.card button{margin-top:10px;padding:10px;width:100%;background:#6366f1;color:white;border:none}
+.cart{background:white;margin:40px;padding:20px;border-radius:12px}
+footer{text-align:center;padding:15px;background:#0f172a;color:white}
